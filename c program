@@ -1,0 +1,27 @@
+#include <stdio.h>
+
+int main()
+{ 
+    int roll;
+    char name[50];
+    float marks;
+    
+    printf("student management system\n");
+    
+    printf("enter roll number:");
+    scanf("%d" , &roll);
+    
+    printf("enter name:" );
+    scanf("%49s" , name);
+    
+    printf("enter marks:");
+    scanf("%f", &marks);
+    
+    printf("\n--- student details---\n");
+    printf("roll number : %d\n", roll);
+    printf("name: %s\n", name );
+    printf("marks: %.2f\n", marks);
+    
+    return 0;
+    
+}
